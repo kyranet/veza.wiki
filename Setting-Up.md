@@ -1,5 +1,3 @@
-## Setting Up
-
 The most basic set up is a server. A server can be used as a "hub" for future clients to connect to, and it's available in both [IPC] and [TCP].
 
 To create it, we will import `Server` from `veza` and create a new instance of it, giving it the identifier name for all of its clients, and then we will make it listen to connections.
